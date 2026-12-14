@@ -3,8 +3,8 @@ set -e
 
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 
-if [ -z "$GITHUB_TOKEN" ]; then
-  echo "Error: GITHUB_TOKEN is not set"
+if [ -z "$CODEARTIFACT_AUTH_TOKEN" ]; then
+  echo "Error: CODEARTIFACT_AUTH_TOKEN is not set"
   exit 1
 fi
 

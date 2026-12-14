@@ -17,7 +17,7 @@
     "url": "git+https://github.com/ForwardFinancing/bruno.git"
   },
   "publishConfig": {
-    "registry": "https://npm.pkg.github.com"
+    "registry": "https://forwardfinancing-444068948285.d.codeartifact.us-east-1.amazonaws.com/npm/npm-internal/"
   },
   "scripts": {
     "clean": "rimraf dist",
