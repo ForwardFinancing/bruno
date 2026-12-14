@@ -10,6 +10,11 @@ bru import openapi --source path/to/openapi.yaml --output ./my-collection --coll
 ## How to make a new release?
 
 - Bump the version in packages/bruno-cli/package.json and packages/bruno-converters/package.json
+- Get a CodeArtifact publish token with a shared-services AWS profile that has publish rights (devops):
+```bash
+export CODEARTIFACT_AUTH_TOKEN=$(aws codeartifact get-authorization-token --domain forwardfinancing \
+  --domain-owner 444068948285 --query authorizationToken --output text --profile <shared-services profile>)
+```
 - Then run
 ```aiignore
 scripts/publish-cli.sh  
